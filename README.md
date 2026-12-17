@@ -59,4 +59,3 @@ Watch as Aria receives the task, delegates it to the News Agent and Dev Agent, a
 - Integration of custom tools for web scraping and local file execution.
 - Dynamic task generation based on live user inputs.
 
-*(Note: The previous Tkinter GUI and local Ollama integrations have been deprecated in favor of this advanced CrewAI orchestration model. Local build scripts like `build_windows.bat` are effectively retired for this pure orchestration setup).*
