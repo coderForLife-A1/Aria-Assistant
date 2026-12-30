@@ -9,6 +9,7 @@
 The system uses a modular, multi-agent framework:
 
 - **`aria.py`**: The main orchestrator script. It initializes the LLM engine (`gpt-4o-mini`), establishes the Crew, defines the execution workflow (Tasks), and kicks off the process.
+
 - **`agents.py`**: Contains the specialized agents, making it easy to debug, scale, and add new capabilities.
 
 ### Current Agent Roster
